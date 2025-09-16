@@ -1,0 +1,13 @@
+#Soukaina Hakkal, Ayoub Ait Lahcen, XGBoost To Enhance Learner Performance Prediction, Computers and Education: Artificial Intelligence, Volume 7, 2024, 100254,
+
+#ISSN 2666-920X, https://doi.org/10.1016/j.caeai.2024.100254. (https://www.sciencedirect.com/science/article/pii/S2666920X24000572)
+
+#Intelligent tutoring systems was developed in the mid-1980s and is customized to adapt to the learner’s abilities and knowledge. Knowledge assessments are crucial for understanding learners and for tracking future performance to use intelligent tutoring system. In the current big data era, the education system has a vast amount of data on learners performance. This study is aimed at enhanced performance of logistic regression based models by using XGBoost. Utilizing XGBoost along with other logistic regression models has not been used to calculate a learner’s performance and is crucial to prediction of the learner’s performance with answering questions correctly.
+
+ 
+
+#Zhang P, Jia Y, Shang Y. Research and application of XGBoost in imbalanced data. International Journal of Distributed Sensor Networks. 2022;18(6). doi:10.1177/15501329221106935Links to an external site.
+#The amount of data that we have access to is immense and complicated, which requires a system of analysis for the amount of information. The concept of data imbalance comes from uneven distribution of data. The current methods used for imbalanced data, aim at accuracy and are based on the premise that the data is distributed evenly, but lack for the minority samples. XG boost is an ensemble learning algorithm with the ability of high flexibility, robustness, high scalability, high predictability, and high model training performance. The key of this article is by focusing on improving and enhancing XGBOOST for data imbalance and using the classification elements of XG boost to improve current technology and ensemble learning algorithm.
+ 
+
+#(https://journals.sagepub.com/doi/full/10.1177/15501329221106935Links to an external site.)
